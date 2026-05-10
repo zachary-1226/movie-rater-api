@@ -1,0 +1,9 @@
+[project]
+name = "movie-rater"
+version = "1.0.0"
+description = "A movie rating backend API"
+authors = [
+    {name = "Zachary", email = "zachary@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.7"
